@@ -1,0 +1,44 @@
+.container{
+    background-color: black;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+}
+
+.first{
+    width: 50%;
+    height: 100vh;
+    background-color: black;
+    box-sizing: border-box;
+    padding: 5%;
+    color: white;
+}
+
+.second{
+    width: 50%;
+    height: 100vh;
+    background-color: teal;
+    padding: 5%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bmi_first{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.text{
+    color: white;
+    text-align: start;
+    margin: 5px 0;
+}
+
+input{
+    width: 70%;
+}
